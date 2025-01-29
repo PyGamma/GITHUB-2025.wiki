@@ -1,4 +1,6 @@
 # Challenges Faced During Research
+## Challenges Faced During Research
+### Challenges Faced During Research
 
 Conducting research comes with various challenges that can affect the quality and progress of the study. These challenges 
 may be related to data collection, resources, time, or ethical considerations. Below are some common research challenges:  
