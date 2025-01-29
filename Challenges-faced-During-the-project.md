@@ -30,7 +30,7 @@ may be related to data collection, resources, time, or ethical considerations. B
 **_7. Financial Constraints_**
 - Conducting field research, purchasing software, or accessing paid journals requires financial resources that may not always be available.  
 
-**_8. Publishing and Peer Review Challenges _**
+**_8. Publishing and Peer Review Challenges_**
 - Getting research published in reputable journals can be difficult due to strict peer review processes.  
 - Rejection or criticism from reviewers may require extensive revisions and resubmissions.  
 
