@@ -3,7 +3,7 @@
 Conducting research comes with various challenges that can affect the quality and progress of the study. These challenges 
 may be related to data collection, resources, time, or ethical considerations. Below are some common research challenges:  
 
-**_1. Limited Access to Resources _**
+**_1. Limited Access to Resources_**
 - Researchers may struggle to access relevant books, journals, or databases due to financial constraints or restrictions.  
 - Some essential articles or reports may be behind paywalls, making it difficult to gather comprehensive information.  
 
