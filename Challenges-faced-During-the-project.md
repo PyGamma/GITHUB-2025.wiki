@@ -11,15 +11,15 @@ may be related to data collection, resources, time, or ethical considerations. B
 - Obtaining accurate and reliable data can be challenging, especially in primary research involving surveys, interviews, or experiments.  
 - Participants may refuse to cooperate, provide biased responses, or fail to respond at all.  
 
-**_3. Time Constraints _**
+**_3. Time Constraints_**
 - Research can be time-consuming, and balancing it with other responsibilities (such as work or studies) can be difficult.  
 - Delays in data collection or unexpected challenges can extend the research timeline.  
 
-**_4. Ethical Issues _** 
+**_4. Ethical Issues_** 
 - Ensuring confidentiality and obtaining informed consent from participants can be complex.  
 - Misuse of data or plagiarism can compromise the integrity of the research.  
 
-**_5. Lack of Proper Guidance _**
+**_5. Lack of Proper Guidance_**
 - Inexperienced researchers may struggle with structuring their research, choosing appropriate methodologies, or analyzing data effectively.  
 - Limited supervision or mentorship can lead to errors and delays.  
 
@@ -27,7 +27,7 @@ may be related to data collection, resources, time, or ethical considerations. B
 - Using statistical tools, software, or programming languages for data analysis can be difficult for those with limited technical skills.  
 - Misinterpretation of data can lead to incorrect conclusions.  
 
-**_7. Financial Constraints _**
+**_7. Financial Constraints_**
 - Conducting field research, purchasing software, or accessing paid journals requires financial resources that may not always be available.  
 
 **_8. Publishing and Peer Review Challenges _**
