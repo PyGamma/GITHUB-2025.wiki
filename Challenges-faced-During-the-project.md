@@ -35,3 +35,6 @@ may be related to data collection, resources, time, or ethical considerations. B
 - Rejection or criticism from reviewers may require extensive revisions and resubmissions.  
 
 Overcoming these challenges requires careful planning, persistence, collaboration, and the use of available resources effectively.
+
+
+# Solution Used
